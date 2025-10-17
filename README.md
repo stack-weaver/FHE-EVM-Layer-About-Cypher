@@ -241,6 +241,6 @@ Check the documetation for a step by step guide how to run own
   
   
 
-[Build and deploy smart contracts]: <https://github.com/z1labs/Cypher>
+[Build and deploy smart contracts]: <https://github.com/stack-weaver/Cypher>
 
-[Use Metamask Cypher snap to for an easy access to decryption service]: <https://github.com/z1labs/Cypher>
+[Use Metamask Cypher snap to for an easy access to decryption service]: <https://github.com/stack-weaver/Cypher>
